@@ -1,0 +1,51 @@
+[package]
+name = "ofps-launcher"
+version = "0.1.0"
+edition = "2021"
+description = "Private-server launcher for OverField (no Python / mitmproxy required)"
+license = "AGPL-3.0-only"
+
+[dependencies]
+anyhow = "1"
+bytes = "1"
+dirs = "5"
+eframe = "0.37"
+egui = "0.37"
+env_logger = "0.11"
+http = "1"
+http-body-util = "0.1"
+hyper = { version = "1", features = ["full"] }
+hyper-util = { version = "0.1", features = ["full"] }
+# jpeg is needed: the bundled v5 key art is a JPEG (assets/keyart-overfield.jpg).
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+keyring = "2"
+log = "0.4"
+pem = "3"
+rfd = "0.15"
+rcgen = { version = "0.13", features = ["ring", "x509-parser"] }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls", "json"] }
+ring = "0.17"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+tokio-util = "0.7"
+toml = "0.8"
+time = { version = "0.3", features = ["macros"] }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_Networking_WinInet",
+    "Win32_Security_Cryptography",
+    "Win32_System_Registry",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
+panic = "abort"
+
