@@ -3,6 +3,9 @@
 Rust/eframe launcher yang menjalankan game dengan proxy lokal bawaan — tanpa Python,
 mitmproxy, atau Steam Launch Options.
 
+**Unduh binary siap pakai (Windows/Linux):** https://kaleido.nyanpo.my.id ·
+**Discord komunitas:** https://discord.gg/wHn74QRYVC
+
 ## Build
 
 ```bash
