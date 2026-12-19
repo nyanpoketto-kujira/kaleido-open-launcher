@@ -1,12 +1,9 @@
-# Kaleido Open Launcher (KOL)
+<p align="center"><img src=".github/assets/banner.svg" alt="Kaleido Open Launcher" width="100%"></p>
 
-**Bahasa Indonesia** · [English](README.en.md)
+# Kaleido Open Launcher (KOL)
 
 Rust/eframe launcher yang menjalankan game dengan proxy lokal bawaan — tanpa Python,
 mitmproxy, atau Steam Launch Options.
-
-**Unduh binary siap pakai (Windows/Linux):** https://kaleido.nyanpo.my.id ·
-**Discord komunitas:** https://discord.gg/wHn74QRYVC
 
 ## Build
 
